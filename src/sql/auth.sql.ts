@@ -1,0 +1,8 @@
+export const AuthSql = {
+    getAll: "SELECT * FROM auth ORDER BY id DESC",
+    insert: "INSERT INTO auth (name, email, password, role) VALUES ($1, $2, $3, $4) RETURNING *",
+    update: "UPDATE auth SET name=$1, email=$2, password=$3, role=$4 WHERE id=$5",
+    delete: "DELETE FROM auth WHERE id=$1",
+    getById: "SELECT * FROM auth WHERE id=$1",
+    findUserByEmail: "SELECT * FROM auth WHERE email=$1"
+};
