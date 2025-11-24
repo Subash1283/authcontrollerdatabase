@@ -5,5 +5,6 @@ export declare const AuthSql: {
     delete: string;
     getById: string;
     findUserByEmail: string;
+    checkUser: string;
 };
 //# sourceMappingURL=auth.sql.d.ts.map

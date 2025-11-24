@@ -12,10 +12,10 @@ router.get("/",(req:Request, res:Response)=>{
     assignmentController.getAssignment(req,res);
 
 });
-router.patch("/",(req:Request,res:Response)=>{
-    assignmentController.updateAssignment(req,res);
-
+router.patch("/:id", (req: Request, res: Response) => {
+    assignmentController.updateAssignment(req, res);
 });
+
 router.delete("/:id",(req:Request,res:Response)=>{
     assignmentController.deleteAssignment(req,res);
 });

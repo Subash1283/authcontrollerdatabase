@@ -8,7 +8,7 @@ const app_error_1 = require("../error/app.error");
 class AuthController {
     authService;
     constructor() {
-        this.authService = new auth_service_1.AuthService;
+        this.authService = new auth_service_1.AuthService();
     }
     async insertUser(request, response, next) {
         let user = new auth_model_1.UserAuth(request.body.id, request.body.name, request.body.email, request.body.password, request.body.role);
@@ -26,9 +26,23 @@ class AuthController {
             throw new app_error_1.AppError("Validation failed", 400, validationErrors);
         }
         const result = await this.authService.insertQuery(user);
+        const { password: _, ...safeUser } = result;
         response.status(201).json({
-            message: "Data has been inserted successfully"
+            message: "Data has been inserted successfully",
+            data: safeUser
         });
+    }
+    async login(request, response, next) {
+        try {
+            const result = await this.authService.loginQuery(request.body.email, request.body.password);
+            response.status(400).json({
+                Message: "login successfully",
+                token: result,
+            });
+        }
+        catch (error) {
+            next(error);
+        }
     }
 }
 exports.AuthController = AuthController;

@@ -1,3 +1,4 @@
+export type UserRole = "admin" | "teacher" | "student";
 export declare class UserAuth {
     id?: number;
     name?: string;

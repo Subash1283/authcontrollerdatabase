@@ -1,0 +1,4 @@
+- [ ] Update src/model/assignment.model.ts to add role: string;
+- [ ] Update src/sql/assignment.sql.ts to include role in insert, update, and select queries.
+- [ ] Update src/service/assignment.service.ts to handle role in insert and update methods.
+- [ ] Provide SQL query to alter the table.

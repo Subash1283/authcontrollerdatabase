@@ -1,1 +1,1 @@
-{"version":3,"file":"assignment.sql.js","sourceRoot":"","sources":["../../src/sql/assignment.sql.ts"],"names":[],"mappings":";;;AAAa,QAAA,aAAa,GAAC;IACvB,MAAM,EAAC,iDAAiD;IACxD,MAAM,EAAC,6HAA6H;IACpI,MAAM,EAAC,kHAAkH;IACzH,MAAM,EAAC,0CAA0C;IACjD,OAAO,EAAC,4CAA4C;CAEvD,CAAC"}
+{"version":3,"file":"assignment.sql.js","sourceRoot":"","sources":["../../src/sql/assignment.sql.ts"],"names":[],"mappings":";;;AAAa,QAAA,aAAa,GAAG;IAC3B,MAAM,EAAE,iDAAiD;IACzD,MAAM,EAAC,wJAAwJ;IAC/J,MAAM,EAAC,mIAAmI;IAC3I,MAAM,EAAE,0CAA0C;IACnD,OAAO,EAAE,4CAA4C;CACpD,CAAC"}

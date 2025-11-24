@@ -7,8 +7,11 @@ const express_1 = __importDefault(require("express"));
 const auth_controller_1 = require("../controller/auth.controller");
 const router = express_1.default.Router();
 const authController = new auth_controller_1.AuthController();
-router.post("/", (req, res, next) => {
+router.post("/register", (req, res, next) => {
     authController.insertUser(req, res, next);
+});
+router.post("/login", (req, res, next) => {
+    authController.login(req, res, next);
 });
 exports.default = router;
 //# sourceMappingURL=auth.router.js.map

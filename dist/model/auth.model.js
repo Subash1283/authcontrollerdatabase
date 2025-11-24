@@ -46,7 +46,7 @@ __decorate([
     __metadata("design:type", String)
 ], UserAuth.prototype, "password", void 0);
 __decorate([
-    (0, class_validator_2.IsString)({ message: "role must not be empty" }),
+    (0, class_validator_1.IsEnum)(["admin", "student", "teacher", { message: "Role must be teacher,student or admin" }]),
     __metadata("design:type", String)
 ], UserAuth.prototype, "role", void 0);
 //# sourceMappingURL=auth.model.js.map

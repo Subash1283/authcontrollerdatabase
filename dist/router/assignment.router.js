@@ -13,7 +13,7 @@ router.post("/", (req, res) => {
 router.get("/", (req, res) => {
     assignmentController.getAssignment(req, res);
 });
-router.patch("/", (req, res) => {
+router.patch("/:id", (req, res) => {
     assignmentController.updateAssignment(req, res);
 });
 router.delete("/:id", (req, res) => {

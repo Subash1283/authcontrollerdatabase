@@ -7,6 +7,7 @@ exports.AuthSql = {
     update: "UPDATE auth SET name=$1, email=$2, password=$3, role=$4 WHERE id=$5",
     delete: "DELETE FROM auth WHERE id=$1",
     getById: "SELECT * FROM auth WHERE id=$1",
-    findUserByEmail: "SELECT * FROM auth WHERE email=$1"
+    findUserByEmail: "SELECT * FROM auth WHERE email=$1",
+    checkUser: "SELECT * FROM auth where email = $1 && password =$2"
 };
 //# sourceMappingURL=auth.sql.js.map
